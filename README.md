@@ -3,7 +3,7 @@
 https://pharmasug.org/proceedings/2026/TT/PharmaSUG-2026-TT-241.pdf
 
 Load outputs into LLM-AI might consume a lot of token, the above paper proposed a solution - TOON(Token-Oriented Object Notation), to contain more strcutured sas dataset;          
-<img width="898" height="264" alt="image" src="https://github.com/user-attachments/assets/2883f732-04ae-43a2-b9fa-311da7b1006e" />
+<img width="698" height="194" alt="image" src="https://github.com/user-attachments/assets/2883f732-04ae-43a2-b9fa-311da7b1006e" />
 
 
 **Goal: Now, explore a similar way to make LLM read RTF in an efficient way, cost less token and do not lose any raw info.**
@@ -14,7 +14,7 @@ Why Do We Need a Parser for Clinical Outputs RTF?
 
 **Why might this be an unavoidable challenge when using LLMs to process outputs?** The underlying challenge: RTF is designed for human-presentation, while LLMs process tokens within a limited context window. A parser helps bridge this gap.
 
-<img width="1236" height="724" alt="ReporTOON-Classic" src="https://github.com/user-attachments/assets/b4d4955a-fac6-45ec-b3f9-29289cd8b1a1" />
+<img width="936" height="524" alt="ReporTOON-Classic" src="https://github.com/user-attachments/assets/b4d4955a-fac6-45ec-b3f9-29289cd8b1a1" />
 
 Noted that RTF are now allowed to be integrated with unrestricted LLM. Here the benchmark used the public example ADaM dataset from R [{pharmaverseadam}](https://github.com/pharmaverse/pharmaverseadam),package .
 
