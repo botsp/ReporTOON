@@ -3,7 +3,7 @@
 https://pharmasug.org/proceedings/2026/TT/PharmaSUG-2026-TT-241.pdf
 
 Load outputs into LLM-AI might consume a lot of token, the above paper proposed a solution - TOON(Token-Oriented Object Notation), to contain more strcutured sas dataset;          
-<img width="708" height="153" alt="image" src="https://github.com/user-attachments/assets/193f13c7-87fc-4617-8529-386b1a30df0b" />
+<img width="983" height="330" alt="image" src="https://github.com/user-attachments/assets/bb9663a1-2c23-4f7b-bca8-2a5df4c58a55" />
 
 
 **Goal: Now, explore a similar way to make LLM read RTF in an efficient way, cost less token and do not lose any raw info.**
@@ -72,7 +72,7 @@ Routine output review task, for example:
   ...          
 
 ### 4. Q&A
-Please click here(https://github.com/botsp/ReporTOON/blob/main/Q%26A.md), may reduce your concerns about this project.
+Please click here([QA.md](https://github.com/botsp/ReporTOON/blob/main/QA.md)), may reduce your concerns about this project.
 
 ### 5. Future task
 Upgrade Codex subscription plan and buy more usage credits...
