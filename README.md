@@ -3,7 +3,7 @@
 https://pharmasug.org/proceedings/2026/TT/PharmaSUG-2026-TT-241.pdf
 
 Load outputs into LLM-AI might consume a lot of token, the above paper proposed a solution - TOON(Token-Oriented Object Notation), to contain more strcutured sas dataset;          
-<img width="983" height="330" alt="image" src="https://github.com/user-attachments/assets/bb9663a1-2c23-4f7b-bca8-2a5df4c58a55" />
+<img width="898" height="264" alt="image" src="https://github.com/user-attachments/assets/2883f732-04ae-43a2-b9fa-311da7b1006e" />
 
 
 **Goal: Now, explore a similar way to make LLM read RTF in an efficient way, cost less token and do not lose any raw info.**
@@ -44,9 +44,7 @@ Token usage decreased across all tested files, with per-file reductions ranging 
 
 Using tiktoken version 0.14.0 with the o200k_base encoding to [count](https://github.com/botsp/ReporTOON/blob/main/converter/count_gpt54_tokens.py) token at file level.
 
-
-<img width="9600" height="2800" alt="gpt54sidebyside800dpi" src="https://github.com/user-attachments/assets/74be0e5c-5ff2-4c51-b310-3f9c6d26bf20" />
-
+<img width="9600" height="2800" alt="gpt54sidebyside800dpi" src="https://github.com/user-attachments/assets/21378557-d62f-4b7a-992a-72bf2288b982" />
 
 | $D_{\\text{RTF}}$ Range (KiB/page) | Number of Files | Median Token Reduction |
 |--------------------|-----------------|------------------------|
