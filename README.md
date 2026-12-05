@@ -3,7 +3,7 @@
 https://pharmasug.org/proceedings/2026/TT/PharmaSUG-2026-TT-241.pdf
 
 Load outputs into LLM-AI might consume a lot of token, the above paper proposed a solution - TOON(Token-Oriented Object Notation), to contain more strcutured sas dataset;          
-<img width="698" height="194" alt="image" src="https://github.com/user-attachments/assets/2883f732-04ae-43a2-b9fa-311da7b1006e" />
+<img width="698" height="194"alt="image" src="https://github.com/user-attachments/assets/ae33c72f-6718-47d4-9a4a-7ea284d7c80b" />
 
 
 **Goal: Now, explore a similar way to make LLM read RTF in an efficient way, cost less token and do not lose any raw info.**
@@ -14,7 +14,7 @@ Why Do We Need a Parser for Clinical Outputs RTF?
 
 **Why might this be an unavoidable challenge when using LLMs to process outputs?** The underlying challenge: RTF is designed for human-presentation, while LLMs process tokens within a limited context window. A parser helps bridge this gap.
 
-<img width="936" height="524" alt="ReporTOON-Classic" src="https://github.com/user-attachments/assets/b4d4955a-fac6-45ec-b3f9-29289cd8b1a1" />
+<img width="936" height="524" alt="image" src="https://github.com/user-attachments/assets/5bdb270a-d3f3-40a3-a106-2f8a18be934d" />
 
 Noted that RTF are now allowed to be integrated with unrestricted LLM. Here the benchmark used the public example ADaM dataset from R [{pharmaverseadam}](https://github.com/pharmaverse/pharmaverseadam),package .
 
@@ -44,7 +44,7 @@ Token usage decreased across all tested files, with per-file reductions ranging 
 
 Using tiktoken version 0.14.0 with the o200k_base encoding to [count](https://github.com/botsp/ReporTOON/blob/main/converter/count_gpt54_tokens.py) token at file level.
 
-<img width="9600" height="2800" alt="gpt54sidebyside800dpi" src="https://github.com/user-attachments/assets/21378557-d62f-4b7a-992a-72bf2288b982" />
+<img width="9600" height="2800" alt="image" src="https://github.com/user-attachments/assets/c042aea1-0d1b-45f6-92ff-3592a057ca61" />
 
 | $D_{\\text{RTF}}$ Range (KiB/page) | Number of Files | Median Token Reduction |
 |--------------------|-----------------|------------------------|
