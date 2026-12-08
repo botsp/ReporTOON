@@ -16,7 +16,7 @@ Why Do We Need a Parser for Clinical Outputs RTF?
 
 <img width="936" height="524" alt="image" src="https://github.com/user-attachments/assets/5bdb270a-d3f3-40a3-a106-2f8a18be934d" />
 
-Noted that RTF are now allowed to be integrated with unrestricted LLM. Here the benchmark used the public example ADaM dataset from R [{pharmaverseadam}](https://github.com/pharmaverse/pharmaverseadam),package .
+Noted that RTF are not allowed to be integrated with unrestricted LLM. Here the benchmark used the public example ADaM dataset from R [{pharmaverseadam}](https://github.com/pharmaverse/pharmaverseadam),package .
 
 ### 1. Create a solid parser -  convert RTF to toon
 - Reatain title, footnote, header, footer, column, row label&values, indentation, blank row,grid line, alignment space, page into toon file;
