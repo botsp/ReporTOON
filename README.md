@@ -75,4 +75,6 @@ Please click here([QA.md](https://github.com/botsp/ReporTOON/blob/main/QA.md)), 
 ### 5. Future task
 Upgrade Codex subscription plan and buy more usage credits...
 
-Plan a more solid benchmark
+Plan a more solid benchmark;
+
+2026-12-22: To support RTF from some R packages, likes {rtfrepoter}, {reporter}.
