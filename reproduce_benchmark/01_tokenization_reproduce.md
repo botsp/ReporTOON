@@ -1,7 +1,7 @@
 ### Reproduce the Token Benchmark
 2026-12
 
-First, we reproduce the tokenization-level reduction benchmark, which is a key prerequisite for reducing reasoning-token usage and can be rigorously reproduced.
+First, we reproduce the tokenization-level reduction benchmark, which is a key prerequisite for reducing reasoning-token usage and **this can be rigorously reproduced**.
 As of November 2026, only GPT 5.x [tokenizers](https://developers.openai.com/api/docs/tokenizer) had been publicly released, and we use the GPT 5.4 tokenizer here. Although GPT 6.3 Astra are now available, we have not yet adopted them in this work. Future work will evaluate performance with newer models.
 
 
