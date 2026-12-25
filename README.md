@@ -57,7 +57,8 @@ Using tiktoken version 0.14.0 with the o200k_base encoding to [count](https://gi
 - Benchmark2(Larger-size)               
 Using `tiktoken` 0.14.0 with `o200k_base`, total token usage decreased from 219,225,650 to 49,174,857, an aggregate reduction of **77.57%**. The median per-file token reduction was **63.19%**. Aggregate file-size reduction was **65.20%**, and the median per-file file-size reduction was **45.34%**.
 
-<img width="9600" height="2800" alt="grouped_reductions" src="https://github.com/user-attachments/assets/c7201dfb-b46a-4cbb-89a8-a2d247a08aae" />
+<img width="3840" height="1290" alt="grouped_reductions" src="https://github.com/user-attachments/assets/8bb2f933-7d2e-40d4-9364-9128f6a44a6f" />
+
 
 | $D_{\\text{RTF}}$ Range (KiB/page) | Number of Files | Median Token Reduction |
 | --- | ---: | ---: |
