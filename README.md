@@ -40,6 +40,7 @@ Here, we use $D_{\\text{RTF}}$ as a measure of RTF information density.
 
 $$D_{\\text{RTF}} = \\frac{\\text{RTF File Size (KiB)}}{\\text{Number of Pages in the Original Report}}$$
 
+- Benchmark1(Smaller-size)         
 Token usage decreased across all tested files, with per-file reductions ranging from 51.21% to 86.96%. The overall token reduction was 74.98%, while the median per-file reduction was 68.52%. Most tested files achieved reductions between 50% and 70%
 
 Using tiktoken version 0.14.0 with the o200k_base encoding to [count](https://github.com/botsp/ReporTOON/blob/main/converter/count_gpt54_tokens.py) token at file level.
@@ -53,7 +54,21 @@ Using tiktoken version 0.14.0 with the o200k_base encoding to [count](https://gi
 | 10.70–15.58        | 46              | 66.8%                 |
 | 15.72–31.65        | 46              | 73.2%                 | 
 
+- Benchmark2(Larger-size)               
+Using `tiktoken` 0.14.0 with `o200k_base`, total token usage decreased from 219,225,650 to 49,174,857, an aggregate reduction of **77.57%**. The median per-file token reduction was **63.19%**. Aggregate file-size reduction was **65.20%**, and the median per-file file-size reduction was **45.34%**.
 
+<img width="9600" height="2800" alt="grouped_reductions" src="https://github.com/user-attachments/assets/c7201dfb-b46a-4cbb-89a8-a2d247a08aae" />
+
+| RTF Density Range (KiB/SAS logical page) | Number of Files | Median Token Reduction |
+| --- | ---: | ---: |
+| 5.66-10.11 | 45 | 59.1% |
+| 10.15-12.11 | 46 | 62.9% |
+| 12.12-13.46 | 46 | 63.9% |
+| 13.50-21.46 | 46 | 66.4% |
+
+The density quartiles show increasing median token and file-size reductions. The >100-page group has the largest median reductions, although the page-group trend is not strictly monotonic. These findings are directionally consistent with the earlier benchmark; the two rounds are reported separately, not pooled.
+
+- 
 #### 3.2 LLM prompts for benchmark:
 Routine output review task, for example:
   
