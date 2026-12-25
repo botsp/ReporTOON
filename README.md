@@ -59,7 +59,7 @@ Using `tiktoken` 0.14.0 with `o200k_base`, total token usage decreased from 219,
 
 <img width="9600" height="2800" alt="grouped_reductions" src="https://github.com/user-attachments/assets/c7201dfb-b46a-4cbb-89a8-a2d247a08aae" />
 
-| RTF Density Range (KiB/SAS logical page) | Number of Files | Median Token Reduction |
+| $D_{\\text{RTF}}$ Range (KiB/page) | Number of Files | Median Token Reduction |
 | --- | ---: | ---: |
 | 5.66-10.11 | 45 | 59.1% |
 | 10.15-12.11 | 46 | 62.9% |
