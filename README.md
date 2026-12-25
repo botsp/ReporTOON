@@ -41,7 +41,7 @@ Here, we use $D_{\\text{RTF}}$ as a measure of RTF information density.
 $$D_{\\text{RTF}} = \\frac{\\text{RTF File Size (KiB)}}{\\text{Number of Pages in the Original Report}}$$
 
 - Benchmark1(Smaller-size)         
-Token usage decreased across all tested files, with per-file reductions ranging from 51.21% to 86.96%. The overall token reduction was 74.98%, while the median per-file reduction was 68.52%. Most tested files achieved reductions between 50% and 70%
+Token usage decreased across all tested files, with per-file reductions ranging from 51.21% to 86.96%. The overall token reduction was 74.98%, while the median per-file reduction was 68.52%. Most tested files achieved reductions between 50% and 70%. Aggregate reduction is calculated from total token counts; median reduction is calculated across individual reports.
 
 Using tiktoken version 0.14.0 with the o200k_base encoding to [count](https://github.com/botsp/ReporTOON/blob/main/converter/count_gpt54_tokens.py) token at file level.
 
