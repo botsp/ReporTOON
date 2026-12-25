@@ -66,9 +66,8 @@ Using `tiktoken` 0.14.0 with `o200k_base`, total token usage decreased from 219,
 | 12.12-13.46 | 46 | 63.9% |
 | 13.50-21.46 | 46 | 66.4% |
 
-The density quartiles show increasing median token and file-size reductions. The >100-page group has the largest median reductions, although the page-group trend is not strictly monotonic. These findings are directionally consistent with the earlier benchmark; the two rounds are reported separately, not pooled.
+The density quartiles show increasing median token and file-size reductions. The >100-page group has the largest median reductions, although the page-group trend is not strictly monotonic. These findings are directionally consistent with the Benchmark1(Smaller-size); the two rounds are reported separately, not pooled.
 
-- 
 #### 3.2 LLM prompts for benchmark:
 Routine output review task, for example:
   
