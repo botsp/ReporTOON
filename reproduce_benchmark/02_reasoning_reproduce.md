@@ -4,7 +4,7 @@
 
 ### 1.1 Purpose
 
-This guide describes a **transferable benchmark methodology**: use your own reports, questions, and model to compare answer quality and actual model token usage when reading original RTF versus its corresponding ReporTOON representation.
+This guide describes a **transferable benchmark methodology**(But exact reproducibility cannot be guaranteed, as even the same model may produce different results across calls.): use your own reports, questions, and model to compare answer quality and actual model token usage when reading original RTF versus its corresponding ReporTOON representation.
 
 It does not ask others to reproduce a particular experiment, dataset, model, or result. Researchers may select different reports, numbers of questions, and models. The essential requirements are to define and record the protocol in advance and to run both formats for the same question under comparable conditions.
 
