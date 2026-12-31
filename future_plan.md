@@ -24,7 +24,8 @@ The use of LLMs for reviewing clinical reports has been widely discussed in rece
 | GPT-6.3 Astra vs. GPT-5.4 | 220.0% higher (3.20×) | 166.7% higher (2.67×) |
 | GPT-6.3 Astra vs. GPT-5.2 | 357.1% higher (4.57×) | 185.7% higher (2.86×) |
 
-Against this background, I guess TOON is a possible approach worth exploring for clinical RTF reports(this might be not the best solution), with the potential to develop into an open-source project. Several areas would benefit from further work:
+Against this background, I guess TOON is a possible approach worth exploring for clinical RTF reports(this might be not the best or final solution, perhaps one day, cost will no longer be a factor to consider.
+), with the potential to develop into an open-source project. Several areas would benefit from further work:
 
 - Schema validation and broader structural coverage: Further validate the ReportToon format and schema to ensure they can reliably represent a wider range of report structures while preserving all information from the original RTF.           
 - More comprehensive benchmarking: Expand the experimental benchmarks to cover more reports and use cases, providing stronger and more reliable evidence of the approach’s benefits and limitations.            
